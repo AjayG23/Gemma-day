@@ -1,5 +1,5 @@
 # Codebase Documentation Generator 🚀
-
+This Readme file was created using this project itself :)
 An AI-powered local codebase documentation generator. It recursively scans folders on your local disk, filters and ranks files, builds highly structured developer prompts, and leverages a local LM Studio server to generate beautiful, production-ready developer markdown wikis.
 
 ---
